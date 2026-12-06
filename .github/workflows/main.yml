@@ -6,3 +6,4 @@ on:
 jobs:
   create-rg:
     uses: ./.github/workflows/reusable.yaml
+    secrets: inherit
