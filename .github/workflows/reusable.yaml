@@ -1,4 +1,4 @@
-name: Reusable RG Workflow
+name: Reusable RG Workflows
 
 on:
   workflow_call:
