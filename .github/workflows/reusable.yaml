@@ -1,0 +1,13 @@
+
+name: Reusable RG Workflow
+
+on:
+  workflow_call:
+
+jobs:
+  create-rg:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Test Workflow Call
+        run: echo "Bhai! workflow_call successfully execute hua!"
